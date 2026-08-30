@@ -1,0 +1,500 @@
+2026-08-26T00:23:25.1112143Z   - kind: http-rule
+2026-08-26T00:23:25.1112577Z     url: { scheme: ["https"], domain: scanning-api.github.com }
+2026-08-26T00:23:25.1113070Z   - kind: http-rule
+2026-08-26T00:23:25.1113719Z     url: { scheme: ["https"], domain: api.mcp.github.com }
+2026-08-26T00:23:25.1114532Z   - kind: http-rule
+2026-08-26T00:23:25.1115142Z     url: { scheme: ["https"], domain: docs.github.com }
+2026-08-26T00:23:25.1116003Z   - kind: http-rule
+2026-08-26T00:23:25.1116681Z     url:
+2026-08-26T00:23:25.1117608Z       scheme: ["https"]
+2026-08-26T00:23:25.1118269Z       domain: uploads.github.com
+2026-08-26T00:23:25.1118741Z       path: "/copilot/chat/attachments/"
+2026-08-26T00:23:25.1119445Z   # GitHub Actions workflow run artifact storage accounts (Azure blob storage endpoints productionresultssa0-19)
+2026-08-26T00:23:25.1120134Z   - kind: http-rule
+2026-08-26T00:23:25.1120659Z     url: { scheme: ["https"], domain: productionresultssa0.blob.core.windows.net }
+2026-08-26T00:23:25.1121208Z   - kind: http-rule
+2026-08-26T00:23:25.1121712Z     url: { scheme: ["https"], domain: productionresultssa1.blob.core.windows.net }
+2026-08-26T00:23:25.1122258Z   - kind: http-rule
+2026-08-26T00:23:25.1122768Z     url: { scheme: ["https"], domain: productionresultssa2.blob.core.windows.net }
+2026-08-26T00:23:25.1123326Z   - kind: http-rule
+2026-08-26T00:23:25.1123819Z     url: { scheme: ["https"], domain: productionresultssa3.blob.core.windows.net }
+2026-08-26T00:23:25.1124754Z   - kind: http-rule
+2026-08-26T00:23:25.1125283Z     url: { scheme: ["https"], domain: productionresultssa4.blob.core.windows.net }
+2026-08-26T00:23:25.1125862Z   - kind: http-rule
+2026-08-26T00:23:25.1126375Z     url: { scheme: ["https"], domain: productionresultssa5.blob.core.windows.net }
+2026-08-26T00:23:25.1126930Z   - kind: http-rule
+2026-08-26T00:23:25.1127436Z     url: { scheme: ["https"], domain: productionresultssa6.blob.core.windows.net }
+2026-08-26T00:23:25.1127993Z   - kind: http-rule
+2026-08-26T00:23:25.1128680Z     url: { scheme: ["https"], domain: productionresultssa7.blob.core.windows.net }
+2026-08-26T00:23:25.1129412Z   - kind: http-rule
+2026-08-26T00:23:25.1130023Z     url: { scheme: ["https"], domain: productionresultssa8.blob.core.windows.net }
+2026-08-26T00:23:25.1130781Z   - kind: http-rule
+2026-08-26T00:23:25.1131380Z     url: { scheme: ["https"], domain: productionresultssa9.blob.core.windows.net }
+2026-08-26T00:23:25.1132133Z   - kind: http-rule
+2026-08-26T00:23:25.1132736Z     url: { scheme: ["https"], domain: productionresultssa10.blob.core.windows.net }
+2026-08-26T00:23:25.1133458Z   - kind: http-rule
+2026-08-26T00:23:25.1134362Z     url: { scheme: ["https"], domain: productionresultssa11.blob.core.windows.net }
+2026-08-26T00:23:25.1135148Z   - kind: http-rule
+2026-08-26T00:23:25.1135825Z     url: { scheme: ["https"], domain: productionresultssa12.blob.core.windows.net }
+2026-08-26T00:23:25.1136545Z   - kind: http-rule
+2026-08-26T00:23:25.1149988Z     url: { scheme: ["https"], domain: productionresultssa13.blob.core.windows.net }
+2026-08-26T00:23:25.1150642Z   - kind: http-rule
+2026-08-26T00:23:25.1151197Z     url: { scheme: ["https"], domain: productionresultssa14.blob.core.windows.net }
+2026-08-26T00:23:25.1151791Z   - kind: http-rule
+2026-08-26T00:23:25.1152317Z     url: { scheme: ["https"], domain: productionresultssa15.blob.core.windows.net }
+2026-08-26T00:23:25.1153109Z   - kind: http-rule
+2026-08-26T00:23:25.1153626Z     url: { scheme: ["https"], domain: productionresultssa16.blob.core.windows.net }
+2026-08-26T00:23:25.1154581Z   - kind: http-rule
+2026-08-26T00:23:25.1155267Z     url: { scheme: ["https"], domain: productionresultssa17.blob.core.windows.net }
+2026-08-26T00:23:25.1155857Z   - kind: http-rule
+2026-08-26T00:23:25.1156382Z     url: { scheme: ["https"], domain: productionresultssa18.blob.core.windows.net }
+2026-08-26T00:23:25.1156956Z   - kind: http-rule
+2026-08-26T00:23:25.1157459Z     url: { scheme: ["https"], domain: productionresultssa19.blob.core.windows.net }
+2026-08-26T00:23:25.1157864Z 
+2026-08-26T00:23:25.1158058Z   # Copilot telemetry service endpoints
+2026-08-26T00:23:25.1158489Z   - kind: http-rule
+2026-08-26T00:23:25.1158850Z     url:
+2026-08-26T00:23:25.1159196Z       scheme: ["https"]
+2026-08-26T00:23:25.1159858Z       domain: copilot-telemetry.githubusercontent.com
+2026-08-26T00:23:25.1160765Z   - kind: http-rule
+2026-08-26T00:23:25.1161473Z     url:
+2026-08-26T00:23:25.1162392Z       scheme: ["https"]
+2026-08-26T00:23:25.1162957Z       domain: telemetry.individual.githubcopilot.com
+2026-08-26T00:23:25.1163440Z   - kind: http-rule
+2026-08-26T00:23:25.1163800Z     url:
+2026-08-26T00:23:25.1164432Z       scheme: ["https"]
+2026-08-26T00:23:25.1164884Z       domain: telemetry.business.githubcopilot.com
+2026-08-26T00:23:25.1165343Z   - kind: http-rule
+2026-08-26T00:23:25.1165700Z     url:
+2026-08-26T00:23:25.1166046Z       scheme: ["https"]
+2026-08-26T00:23:25.1166483Z       domain: telemetry.enterprise.githubcopilot.com
+2026-08-26T00:23:25.1166808Z 
+2026-08-26T00:23:25.1166955Z ---
+2026-08-26T00:23:25.1167291Z version: 0.0.1
+2026-08-26T00:23:25.1167638Z rules:
+2026-08-26T00:23:25.1167987Z   - kind: http-rule
+2026-08-26T00:23:25.1168375Z     url: { scheme: ["https"], domain: go.dev }
+2026-08-26T00:23:25.1168824Z   - kind: http-rule
+2026-08-26T00:23:25.1169230Z     url: { scheme: ["https"], domain: golang.org }
+2026-08-26T00:23:25.1169685Z   - kind: http-rule
+2026-08-26T00:23:25.1170116Z     url: { scheme: ["https"], domain: proxy.golang.org }
+2026-08-26T00:23:25.1170576Z   - kind: http-rule
+2026-08-26T00:23:25.1170996Z     url: { scheme: ["https"], domain: sum.golang.org }
+2026-08-26T00:23:25.1171453Z   - kind: http-rule
+2026-08-26T00:23:25.1171970Z     url: { scheme: ["https"], domain: pkg.go.dev }
+2026-08-26T00:23:25.1172822Z   - kind: http-rule
+2026-08-26T00:23:25.1173580Z     url: { scheme: ["https"], domain: goproxy.io }
+2026-08-26T00:23:25.1174939Z   - kind: http-rule
+2026-08-26T00:23:25.1175429Z     url:
+2026-08-26T00:23:25.1175784Z       scheme: ["https"]
+2026-08-26T00:23:25.1176184Z       domain: storage.googleapis.com
+2026-08-26T00:23:25.1176640Z       path: "/proxy-golang-org-prod/"
+2026-08-26T00:23:25.1176930Z 
+2026-08-26T00:23:25.1177077Z ---
+2026-08-26T00:23:25.1177410Z version: 0.0.1
+2026-08-26T00:23:25.1177759Z rules:
+2026-08-26T00:23:25.1178119Z   - kind: http-rule
+2026-08-26T00:23:25.1178575Z     url: { scheme: ["https"], domain: releases.hashicorp.com }
+2026-08-26T00:23:25.1179077Z   - kind: http-rule
+2026-08-26T00:23:25.1179530Z     url: { scheme: ["https"], domain: apt.releases.hashicorp.com }
+2026-08-26T00:23:25.1180028Z   - kind: http-rule
+2026-08-26T00:23:25.1180484Z     url: { scheme: ["https"], domain: yum.releases.hashicorp.com }
+2026-08-26T00:23:25.1180985Z   - kind: http-rule
+2026-08-26T00:23:25.1181426Z     url: { scheme: ["https"], domain: registry.terraform.io }
+2026-08-26T00:23:25.1181748Z 
+2026-08-26T00:23:25.1181894Z ---
+2026-08-26T00:23:25.1182225Z version: 0.0.1
+2026-08-26T00:23:25.1182886Z rules:
+2026-08-26T00:23:25.1183532Z   - kind: http-rule
+2026-08-26T00:23:25.1184540Z     url: { scheme: ["https"], domain: haskell.org }
+2026-08-26T00:23:25.1185642Z   - kind: http-rule
+2026-08-26T00:23:25.1186423Z     url: { domain: hackage.haskell.org, allow-any-subdomain: true }
+2026-08-26T00:23:25.1186950Z   - kind: http-rule
+2026-08-26T00:23:25.1187618Z     url: { scheme: ["https"], domain: get-ghcup.haskell.org }
+2026-08-26T00:23:25.1188124Z   - kind: http-rule
+2026-08-26T00:23:25.1188564Z     url: { scheme: ["https"], domain: downloads.haskell.org }
+2026-08-26T00:23:25.1188901Z 
+2026-08-26T00:23:25.1189050Z ---
+2026-08-26T00:23:25.1189387Z version: 0.0.1
+2026-08-26T00:23:25.1189735Z rules:
+2026-08-26T00:23:25.1190186Z   - kind: http-rule
+2026-08-26T00:23:25.1190625Z     url: { scheme: ["https"], domain: www.java.com }
+2026-08-26T00:23:25.1191090Z   - kind: http-rule
+2026-08-26T00:23:25.1191501Z     url: { scheme: ["https"], domain: jdk.java.net }
+2026-08-26T00:23:25.1191955Z   - kind: http-rule
+2026-08-26T00:23:25.1192378Z     url: { scheme: ["https"], domain: api.adoptium.net }
+2026-08-26T00:23:25.1192844Z   - kind: http-rule
+2026-08-26T00:23:25.1193258Z     url: { scheme: ["https"], domain: adoptium.net }
+2026-08-26T00:23:25.1193700Z   - kind: http-rule
+2026-08-26T00:23:25.1194403Z     url: { scheme: ["https"], domain: search.maven.org }
+2026-08-26T00:23:25.1194886Z   - kind: http-rule
+2026-08-26T00:23:25.1195321Z     url: { scheme: ["https"], domain: maven.apache.org }
+2026-08-26T00:23:25.1195779Z   - kind: http-rule
+2026-08-26T00:23:25.1196209Z     url: { scheme: ["https"], domain: repo.maven.apache.org }
+2026-08-26T00:23:25.1196689Z   - kind: http-rule
+2026-08-26T00:23:25.1197108Z     url: { scheme: ["https"], domain: repo1.maven.org }
+2026-08-26T00:23:25.1197948Z   - kind: http-rule
+2026-08-26T00:23:25.1198813Z     url: { scheme: ["https"], domain: maven.pkg.github.com }
+2026-08-26T00:23:25.1200047Z   - kind: http-rule
+2026-08-26T00:23:25.1200464Z     url:
+2026-08-26T00:23:25.1200800Z       {
+2026-08-26T00:23:25.1201152Z         scheme: ["https"],
+2026-08-26T00:23:25.1201662Z         domain: maven-central.storage-download.googleapis.com,
+2026-08-26T00:23:25.1202157Z       }
+2026-08-26T00:23:25.1202497Z   - kind: http-rule
+2026-08-26T00:23:25.1202931Z     url: { scheme: ["https"], domain: maven.google.com }
+2026-08-26T00:23:25.1203419Z   - kind: http-rule
+2026-08-26T00:23:25.1203838Z     url: { scheme: ["https"], domain: maven.oracle.com }
+2026-08-26T00:23:25.1204591Z   - kind: http-rule
+2026-08-26T00:23:25.1205039Z     url: { scheme: ["https"], domain: jcenter.bintray.com }
+2026-08-26T00:23:25.1205516Z   - kind: http-rule
+2026-08-26T00:23:25.1205955Z     url: { scheme: ["https"], domain: oss.sonatype.org }
+2026-08-26T00:23:25.1206417Z   - kind: http-rule
+2026-08-26T00:23:25.1206846Z     url: { scheme: ["https"], domain: repo.spring.io }
+2026-08-26T00:23:25.1207304Z   - kind: http-rule
+2026-08-26T00:23:25.1207923Z     url: { scheme: ["https"], domain: gradle.org }
+2026-08-26T00:23:25.1208795Z   - kind: http-rule
+2026-08-26T00:23:25.1209767Z     url: { scheme: ["https"], domain: services.gradle.org }
+2026-08-26T00:23:25.1210374Z   - kind: http-rule
+2026-08-26T00:23:25.1210817Z     url: { scheme: ["https"], domain: plugins.gradle.org }
+2026-08-26T00:23:25.1211290Z   - kind: http-rule
+2026-08-26T00:23:25.1211745Z     url: { scheme: ["https"], domain: plugins-artifacts.gradle.org }
+2026-08-26T00:23:25.1212279Z   - kind: http-rule
+2026-08-26T00:23:25.1212706Z     url: { scheme: ["https"], domain: repo.grails.org }
+2026-08-26T00:23:25.1213167Z   - kind: http-rule
+2026-08-26T00:23:25.1213599Z     url: { scheme: ["https"], domain: download.eclipse.org }
+2026-08-26T00:23:25.1214356Z   - kind: http-rule
+2026-08-26T00:23:25.1214811Z     url: { scheme: ["https"], domain: download.oracle.com }
+2026-08-26T00:23:25.1215137Z 
+2026-08-26T00:23:25.1215284Z ---
+2026-08-26T00:23:25.1215619Z version: 0.0.1
+2026-08-26T00:23:25.1215965Z rules:
+2026-08-26T00:23:25.1216305Z   - kind: http-rule
+2026-08-26T00:23:25.1216716Z     url: { scheme: ["https"], domain: json-schema.org }
+2026-08-26T00:23:25.1217176Z   - kind: http-rule
+2026-08-26T00:23:25.1217607Z     url: { scheme: ["https"], domain: json.schemastore.org }
+2026-08-26T00:23:25.1217934Z 
+2026-08-26T00:23:25.1218082Z ---
+2026-08-26T00:23:25.1218414Z version: 0.0.1
+2026-08-26T00:23:25.1218761Z rules:
+2026-08-26T00:23:25.1219813Z   # Reminder: Lots of `apt` repositories don't use HTTP see: https://superuser.com/questions/1356786/ubuntu-apt-why-are-the-respositories-accessed-over-http
+2026-08-26T00:23:25.1220519Z 
+2026-08-26T00:23:25.1220665Z   # Ubuntu
+2026-08-26T00:23:25.1221008Z   - kind: http-rule
+2026-08-26T00:23:25.1221578Z     url: { scheme: ["http", "https"], domain: archive.ubuntu.com }
+2026-08-26T00:23:25.1222084Z   - kind: http-rule
+2026-08-26T00:23:25.1222721Z     url: { scheme: ["http", "https"], domain: security.ubuntu.com }
+2026-08-26T00:23:25.1223242Z   - kind: http-rule
+2026-08-26T00:23:25.1223699Z     url: { scheme: ["http", "https"], domain: ppa.launchpad.net }
+2026-08-26T00:23:25.1224484Z   - kind: http-rule
+2026-08-26T00:23:25.1224964Z     url: { scheme: ["http", "https"], domain: keyserver.ubuntu.com }
+2026-08-26T00:23:25.1225776Z   - kind: http-rule
+2026-08-26T00:23:25.1226641Z     url: { scheme: ["http", "https"], domain: azure.archive.ubuntu.com }
+2026-08-26T00:23:25.1227638Z   - kind: http-rule
+2026-08-26T00:23:25.1228449Z     url: { scheme: ["http", "https"], domain: api.snapcraft.io }
+2026-08-26T00:23:25.1229033Z 
+2026-08-26T00:23:25.1229223Z   # Debian
+2026-08-26T00:23:25.1229586Z   - kind: http-rule
+2026-08-26T00:23:25.1230024Z     url: { scheme: ["http", "https"], domain: deb.debian.org }
+2026-08-26T00:23:25.1230512Z   - kind: http-rule
+2026-08-26T00:23:25.1230972Z     url: { scheme: ["http", "https"], domain: security.debian.org }
+2026-08-26T00:23:25.1231525Z   - kind: http-rule
+2026-08-26T00:23:25.1232073Z     url: { scheme: ["http", "https"], domain: keyring.debian.org }
+2026-08-26T00:23:25.1232561Z   - kind: http-rule
+2026-08-26T00:23:25.1233013Z     url: { scheme: ["http", "https"], domain: packages.debian.org }
+2026-08-26T00:23:25.1233514Z   - kind: http-rule
+2026-08-26T00:23:25.1234287Z     url: { scheme: ["http", "https"], domain: debian.map.fastlydns.net }
+2026-08-26T00:23:25.1234862Z   - kind: http-rule
+2026-08-26T00:23:25.1235297Z     url: { scheme: ["http", "https"], domain: apt.llvm.org }
+2026-08-26T00:23:25.1235633Z 
+2026-08-26T00:23:25.1235783Z   # Fedora
+2026-08-26T00:23:25.1236129Z   - kind: http-rule
+2026-08-26T00:23:25.1236578Z     url: { scheme: ["https"], domain: dl.fedoraproject.org }
+2026-08-26T00:23:25.1237071Z   - kind: http-rule
+2026-08-26T00:23:25.1237529Z     url: { scheme: ["https"], domain: mirrors.fedoraproject.org }
+2026-08-26T00:23:25.1238039Z   - kind: http-rule
+2026-08-26T00:23:25.1238499Z     url: { scheme: ["https"], domain: download.fedoraproject.org }
+2026-08-26T00:23:25.1238845Z 
+2026-08-26T00:23:25.1238995Z   # CentOS
+2026-08-26T00:23:25.1239338Z   - kind: http-rule
+2026-08-26T00:23:25.1239765Z     url: { scheme: ["https"], domain: mirror.centos.org }
+2026-08-26T00:23:25.1240231Z   - kind: http-rule
+2026-08-26T00:23:25.1240654Z     url: { scheme: ["https"], domain: vault.centos.org }
+2026-08-26T00:23:25.1240968Z 
+2026-08-26T00:23:25.1241121Z   # Alpine
+2026-08-26T00:23:25.1241466Z   - kind: http-rule
+2026-08-26T00:23:25.1241906Z     url: { scheme: ["https"], domain: dl-cdn.alpinelinux.org }
+2026-08-26T00:23:25.1242397Z   - kind: http-rule
+2026-08-26T00:23:25.1242829Z     url: { scheme: ["https"], domain: pkg.alpinelinux.org }
+2026-08-26T00:23:25.1243154Z 
+2026-08-26T00:23:25.1243298Z   # Arch
+2026-08-26T00:23:25.1243635Z   - kind: http-rule
+2026-08-26T00:23:25.1244392Z     url: { scheme: ["https"], domain: mirror.archlinux.org }
+2026-08-26T00:23:25.1244958Z   - kind: http-rule
+2026-08-26T00:23:25.1245376Z     url: { scheme: ["https"], domain: archlinux.org }
+2026-08-26T00:23:25.1245688Z 
+2026-08-26T00:23:25.1245832Z   # SUSE
+2026-08-26T00:23:25.1246171Z   - kind: http-rule
+2026-08-26T00:23:25.1246616Z     url: { scheme: ["https"], domain: download.opensuse.org }
+2026-08-26T00:23:25.1246945Z 
+2026-08-26T00:23:25.1247100Z   # Red Hat
+2026-08-26T00:23:25.1247444Z   - kind: http-rule
+2026-08-26T00:23:25.1247885Z     url: { scheme: ["https"], domain: cdn.redhat.com }
+2026-08-26T00:23:25.1248195Z 
+2026-08-26T00:23:25.1248376Z   # Common Package Mirrors
+2026-08-26T00:23:25.1248968Z   - kind: http-rule
+2026-08-26T00:23:25.1249383Z     url: { scheme: ["https"], domain: packagecloud.io }
+2026-08-26T00:23:25.1249845Z   - kind: http-rule
+2026-08-26T00:23:25.1250292Z     url: { scheme: ["https"], domain: packages.cloud.google.com }
+2026-08-26T00:23:25.1250642Z 
+2026-08-26T00:23:25.1250805Z   # Microsoft Sources
+2026-08-26T00:23:25.1251337Z   - kind: http-rule
+2026-08-26T00:23:25.1251786Z     url: { scheme: ["https"], domain: packages.microsoft.com }
+2026-08-26T00:23:25.1252122Z 
+2026-08-26T00:23:25.1252269Z ---
+2026-08-26T00:23:25.1252673Z version: 0.0.1
+2026-08-26T00:23:25.1253141Z rules:
+2026-08-26T00:23:25.1253554Z   - kind: http-rule
+2026-08-26T00:23:25.1254217Z     url: { scheme: ["https"], domain: npmjs.org }
+2026-08-26T00:23:25.1254887Z   - kind: http-rule
+2026-08-26T00:23:25.1255886Z     url: { scheme: ["https"], domain: npmjs.com }
+2026-08-26T00:23:25.1256716Z   - kind: http-rule
+2026-08-26T00:23:25.1257489Z     url: { scheme: ["https"], domain: registry.npmjs.com }
+2026-08-26T00:23:25.1258384Z   - kind: http-rule
+2026-08-26T00:23:25.1258900Z     url: { scheme: ["https"], domain: registry.npmjs.org }
+2026-08-26T00:23:25.1259380Z   - kind: http-rule
+2026-08-26T00:23:25.1259812Z     url: { scheme: ["https"], domain: skimdb.npmjs.com }
+2026-08-26T00:23:25.1260274Z   - kind: http-rule
+2026-08-26T00:23:25.1260724Z     url: { scheme: ["https"], domain: npm.pkg.github.com }
+2026-08-26T00:23:25.1261198Z   - kind: http-rule
+2026-08-26T00:23:25.1261604Z     url: { scheme: ["https"], domain: api.npms.io }
+2026-08-26T00:23:25.1262064Z   - kind: http-rule
+2026-08-26T00:23:25.1262464Z     url: { scheme: ["https"], domain: nodejs.org }
+2026-08-26T00:23:25.1262918Z   - kind: http-rule
+2026-08-26T00:23:25.1263319Z     url: { scheme: ["https"], domain: yarnpkg.com }
+2026-08-26T00:23:25.1263768Z   - kind: http-rule
+2026-08-26T00:23:25.1264603Z     url: { scheme: ["https"], domain: registry.yarnpkg.com }
+2026-08-26T00:23:25.1265107Z   - kind: http-rule
+2026-08-26T00:23:25.1265538Z     url: { scheme: ["https"], domain: repo.yarnpkg.com }
+2026-08-26T00:23:25.1266016Z   - kind: http-rule
+2026-08-26T00:23:25.1266480Z     url: { domain: deb.nodesource.com }
+2026-08-26T00:23:25.1267290Z   - kind: http-rule
+2026-08-26T00:23:25.1268054Z     url: { scheme: ["https"], domain: get.pnpm.io }
+2026-08-26T00:23:25.1268902Z   - kind: http-rule
+2026-08-26T00:23:25.1269646Z     url: { scheme: ["https"], domain: bun.sh }
+2026-08-26T00:23:25.1270836Z   - kind: http-rule
+2026-08-26T00:23:25.1271397Z     url: { scheme: ["https"], domain: deno.land }
+2026-08-26T00:23:25.1271862Z   - kind: http-rule
+2026-08-26T00:23:25.1272303Z     url: { scheme: ["https"], domain: registry.bower.io }
+2026-08-26T00:23:25.1272775Z   - kind: http-rule
+2026-08-26T00:23:25.1273218Z     url: { scheme: ["https"], domain: binaries.prisma.sh }
+2026-08-26T00:23:25.1273551Z 
+2026-08-26T00:23:25.1273697Z ---
+2026-08-26T00:23:25.1274362Z version: 0.0.1
+2026-08-26T00:23:25.1274741Z rules:
+2026-08-26T00:23:25.1275093Z   - kind: http-rule
+2026-08-26T00:23:25.1275511Z     url: { scheme: ["https"], domain: cpan.org }
+2026-08-26T00:23:25.1275970Z   - kind: http-rule
+2026-08-26T00:23:25.1276386Z     url: { scheme: ["https"], domain: www.cpan.org }
+2026-08-26T00:23:25.1276840Z   - kind: http-rule
+2026-08-26T00:23:25.1277248Z     url: { scheme: ["https"], domain: metacpan.org }
+2026-08-26T00:23:25.1277707Z   - kind: http-rule
+2026-08-26T00:23:25.1278137Z     url: { scheme: ["https"], domain: cpan.metacpan.org }
+2026-08-26T00:23:25.1278457Z 
+2026-08-26T00:23:25.1278596Z ---
+2026-08-26T00:23:25.1278931Z version: 0.0.1
+2026-08-26T00:23:25.1279273Z rules:
+2026-08-26T00:23:25.1279614Z   - kind: http-rule
+2026-08-26T00:23:25.1280050Z     url: { scheme: ["https"], domain: repo.packagist.org }
+2026-08-26T00:23:25.1280520Z   - kind: http-rule
+2026-08-26T00:23:25.1280939Z     url: { scheme: ["https"], domain: packagist.org }
+2026-08-26T00:23:25.1281391Z   - kind: http-rule
+2026-08-26T00:23:25.1281819Z     url: { scheme: ["https"], domain: getcomposer.org }
+2026-08-26T00:23:25.1282353Z 
+2026-08-26T00:23:25.1282502Z ---
+2026-08-26T00:23:25.1282832Z version: 0.0.1
+2026-08-26T00:23:25.1283180Z rules:
+2026-08-26T00:23:25.1283521Z   - kind: http-rule
+2026-08-26T00:23:25.1284334Z     url: { scheme: ["https"], domain: playwright.download.prss.microsoft.com }
+2026-08-26T00:23:25.1284926Z   - kind: http-rule
+2026-08-26T00:23:25.1285512Z     url: { scheme: ["https"], domain: cdn.playwright.dev }
+2026-08-26T00:23:25.1286005Z   - kind: http-rule
+2026-08-26T00:23:25.1286456Z     url: { scheme: ["https"], domain: playwright.azureedge.net }
+2026-08-26T00:23:25.1286963Z   - kind: http-rule
+2026-08-26T00:23:25.1287433Z     url: { scheme: ["https"], domain: playwright-akamai.azureedge.net }
+2026-08-26T00:23:25.1288069Z   - kind: http-rule
+2026-08-26T00:23:25.1288668Z     url: { scheme: ["https"], domain: playwright-verizon.azureedge.net }
+2026-08-26T00:23:25.1289199Z   - kind: http-rule
+2026-08-26T00:23:25.1289562Z     url:
+2026-08-26T00:23:25.1289911Z       scheme: ["https"]
+2026-08-26T00:23:25.1290324Z       domain: storage.googleapis.com
+2026-08-26T00:23:25.1290781Z       path: "/chrome-for-testing-public"
+2026-08-26T00:23:25.1291066Z 
+2026-08-26T00:23:25.1291210Z ---
+2026-08-26T00:23:25.1291548Z version: 0.0.1
+2026-08-26T00:23:25.1291890Z rules:
+2026-08-26T00:23:25.1292229Z   - kind: http-rule
+2026-08-26T00:23:25.1292729Z     url: { scheme: ["https"], domain: pypi.python.org }
+2026-08-26T00:23:25.1293201Z   - kind: http-rule
+2026-08-26T00:23:25.1293614Z     url: { scheme: ["https"], domain: pypi.org }
+2026-08-26T00:23:25.1294327Z   - kind: http-rule
+2026-08-26T00:23:25.1294745Z     url: { scheme: ["https"], domain: pip.pypa.io }
+2026-08-26T00:23:25.1295216Z   - kind: http-rule
+2026-08-26T00:23:25.1295567Z     url:
+2026-08-26T00:23:25.1296045Z       { scheme: ["https"], domain: pythonhosted.org, allow-any-subdomain: true }
+2026-08-26T00:23:25.1296589Z   - kind: http-rule
+2026-08-26T00:23:25.1297043Z     url: { scheme: ["https"], domain: files.pythonhosted.org }
+2026-08-26T00:23:25.1297540Z   - kind: http-rule
+2026-08-26T00:23:25.1297963Z     url: { scheme: ["https"], domain: bootstrap.pypa.io }
+2026-08-26T00:23:25.1298431Z   - kind: http-rule
+2026-08-26T00:23:25.1298858Z     url: { scheme: ["https"], domain: conda.binstar.org }
+2026-08-26T00:23:25.1299321Z   - kind: http-rule
+2026-08-26T00:23:25.1299755Z     url: { scheme: ["https"], domain: conda.anaconda.org }
+2026-08-26T00:23:25.1300218Z   - kind: http-rule
+2026-08-26T00:23:25.1300624Z     url: { scheme: ["https"], domain: binstar.org }
+2026-08-26T00:23:25.1301075Z   - kind: http-rule
+2026-08-26T00:23:25.1301479Z     url: { scheme: ["https"], domain: anaconda.org }
+2026-08-26T00:23:25.1301938Z   - kind: http-rule
+2026-08-26T00:23:25.1302363Z     url: { scheme: ["https"], domain: download.pytorch.org }
+2026-08-26T00:23:25.1302839Z   - kind: http-rule
+2026-08-26T00:23:25.1303258Z     url: { scheme: ["https"], domain: repo.continuum.io }
+2026-08-26T00:23:25.1303719Z   - kind: http-rule
+2026-08-26T00:23:25.1304483Z     url: { scheme: ["https"], domain: repo.anaconda.com }
+2026-08-26T00:23:25.1304829Z 
+2026-08-26T00:23:25.1304975Z ---
+2026-08-26T00:23:25.1305316Z version: 0.0.1
+2026-08-26T00:23:25.1305660Z rules:
+2026-08-26T00:23:25.1306002Z   - kind: http-rule
+2026-08-26T00:23:25.1306419Z     url: { scheme: ["https"], domain: rubygems.org }
+2026-08-26T00:23:25.1306877Z   - kind: http-rule
+2026-08-26T00:23:25.1307306Z     url: { scheme: ["https"], domain: api.rubygems.org }
+2026-08-26T00:23:25.1307763Z   - kind: http-rule
+2026-08-26T00:23:25.1308200Z     url: { scheme: ["https"], domain: rubygems.pkg.github.com }
+2026-08-26T00:23:25.1308687Z   - kind: http-rule
+2026-08-26T00:23:25.1309120Z     url: { scheme: ["https"], domain: bundler.rubygems.org }
+2026-08-26T00:23:25.1309600Z   - kind: http-rule
+2026-08-26T00:23:25.1310024Z     url: { scheme: ["https"], domain: gems.rubyforge.org }
+2026-08-26T00:23:25.1310499Z   - kind: http-rule
+2026-08-26T00:23:25.1310928Z     url: { scheme: ["https"], domain: gems.rubyonrails.org }
+2026-08-26T00:23:25.1311567Z   - kind: http-rule
+2026-08-26T00:23:25.1311997Z     url: { scheme: ["https"], domain: index.rubygems.org }
+2026-08-26T00:23:25.1312456Z   - kind: http-rule
+2026-08-26T00:23:25.1312882Z     url: { scheme: ["https"], domain: cache.ruby-lang.org }
+2026-08-26T00:23:25.1313350Z   - kind: http-rule
+2026-08-26T00:23:25.1313877Z     url: { domain: rvm.io, allow-any-subdomain: true }
+2026-08-26T00:23:25.1314522Z 
+2026-08-26T00:23:25.1314682Z ---
+2026-08-26T00:23:25.1315019Z version: 0.0.1
+2026-08-26T00:23:25.1315364Z rules:
+2026-08-26T00:23:25.1315707Z   - kind: http-rule
+2026-08-26T00:23:25.1316109Z     url: { scheme: ["https"], domain: crates.io }
+2026-08-26T00:23:25.1316564Z   - kind: http-rule
+2026-08-26T00:23:25.1316979Z     url: { scheme: ["https"], domain: index.crates.io }
+2026-08-26T00:23:25.1317445Z   - kind: http-rule
+2026-08-26T00:23:25.1317874Z     url: { scheme: ["https"], domain: static.crates.io }
+2026-08-26T00:23:25.1318336Z   - kind: http-rule
+2026-08-26T00:23:25.1318742Z     url: { scheme: ["https"], domain: sh.rustup.rs }
+2026-08-26T00:23:25.1319209Z   - kind: http-rule
+2026-08-26T00:23:25.1319637Z     url: { scheme: ["https"], domain: static.rust-lang.org }
+2026-08-26T00:23:25.1319958Z 
+2026-08-26T00:23:25.1320106Z ---
+2026-08-26T00:23:25.1320430Z version: 0.0.1
+2026-08-26T00:23:25.1320778Z rules:
+2026-08-26T00:23:25.1321113Z   - kind: http-rule
+2026-08-26T00:23:25.1321554Z     url: { scheme: ["https"], domain: download.swift.org }
+2026-08-26T00:23:25.1322021Z   - kind: http-rule
+2026-08-26T00:23:25.1322425Z     url: { scheme: ["https"], domain: swift.org }
+2026-08-26T00:23:25.1322871Z   - kind: http-rule
+2026-08-26T00:23:25.1323285Z     url: { scheme: ["https"], domain: cocoapods.org }
+2026-08-26T00:23:25.1323736Z   - kind: http-rule
+2026-08-26T00:23:25.1324386Z     url: { scheme: ["https"], domain: cdn.cocoapods.org }
+2026-08-26T00:23:25.1324708Z 
+2026-08-26T00:23:25.1324854Z ----
+2026-08-26T00:23:26.5879312Z Loaded 2 secrets
+2026-08-26T00:23:26.5916226Z A value is from inputs.
+2026-08-26T00:23:26.5916942Z A value is from inputs.
+2026-08-26T00:23:27.2723745Z [cca-engine] Job 256228611-1140146232-c2aa95d5-0b6f-4b4e-8695-fc6850e3f482: action=task trigger=false repo=ahmed9959111-eng/password-manager-resources branch=copilot/410883f7dfc76ab5e6f4f9c5d5543510b4ff7134
+2026-08-26T00:23:27.2725893Z Proceeding without custom agent.
+2026-08-26T00:23:27.2746097Z [cca-engine] Problem statement (96 chars, source=job): Reference: https://github.com/apple/security-pcc/commit/410883f7dfc76ab5e6f4f9c5d5543510b4ff7134
+2026-08-26T00:23:27.3711674Z [cca-engine] Cloning through git proxy: http://localhost:26831/ahmed9959111-eng/password-manager-resources
+2026-08-26T00:23:28.3366241Z [cca-engine] Cloned to /home/runner/work/password-manager-resources/password-manager-resources
+2026-08-26T00:23:28.3490276Z Base commit 'main' not found locally, attempting to fetch from remote
+2026-08-26T00:23:28.6262273Z From http://localhost:26831/ahmed9959111-eng/password-manager-resources
+2026-08-26T00:23:28.6263210Z  * branch            main       -> FETCH_HEAD
+2026-08-26T00:23:28.6263676Z 
+2026-08-26T00:23:28.6368920Z Resolved base commit 'main' to SHA: 72e8e3ceefd9370f1731fdb2f2d9acd16f2efd21 (via FETCH_HEAD)
+2026-08-26T00:23:28.6403455Z CodeQL directory found in toolcache at '/opt/hostedtoolcache/CodeQL/2.26.3/x64'.
+2026-08-26T00:23:28.6436122Z [memory] expAssignmentContextSource present: true
+2026-08-26T00:23:29.1072508Z Memory enablement check: enabled
+2026-08-26T00:23:29.5863379Z [cca-engine] Model resolution: env="sweagent-capi:gemini-3.1-pro-preview" settings="sweagent-capi:gemini-3.1-pro-preview" → resolved="gemini-3.1-pro-preview"
+2026-08-26T00:23:29.5865492Z [cca-engine] Reasoning effort resolution: env="" settings="(not set)" → resolved="medium"
+2026-08-26T00:23:29.5888511Z [cca-engine] CopilotClient log level set to "info" (COPILOT_AGENT_DEBUG=false)
+2026-08-26T00:23:29.5889507Z [cca-engine] CLI path not set; SDK will resolve @github/copilot bundled CLI
+2026-08-26T00:23:29.8884987Z [cca-engine] Discovering MCP tools from proxy...
+2026-08-26T00:23:30.3753154Z [cca-engine] Discovered MCP server: github-mcp-server
+2026-08-26T00:23:30.3754418Z [cca-engine] Discovered MCP server: playwright
+2026-08-26T00:23:30.7009868Z [cca-engine] Hiding overlapping github-mcp-server tools: create_pull_request, update_pull_request, add_reply_to_pull_request_comment, pull_request_review_write, add_comment_to_pending_review
+2026-08-26T00:23:30.8035889Z [cca-engine] fetchProgress returned 0 raw record(s).
+2026-08-26T00:23:30.8038713Z [cca-engine] Parsed 0 session-events record(s): 0 v3, 0 manifest(s), 0 chunk(s); 0 candidate snapshot(s).
+2026-08-26T00:23:30.8882454Z [cca-engine] Parsed 2 legacy V1 session log record(s).
+2026-08-26T00:23:30.8891163Z [cca-engine] No prior session state found; starting fresh.
+2026-08-26T00:23:30.8892430Z [cca-engine] MCP permission gate enabled — non-readOnly GitHub MCP tools will require user approval
+2026-08-26T00:23:30.8956119Z [cca-engine] CCA V3 CAPI proxy listening on http://127.0.0.1:45053, forwarding to https://api.individual.githubcopilot.com
+2026-08-26T00:23:31.5861854Z [cca-engine] Routing host-provided ExP assignment context into the SDK session for telemetry attribution (flights carried through: [none])
+2026-08-26T00:23:32.4818883Z Stopping git-proxy (pid=3149)...
+2026-08-26T00:23:32.5589933Z [cca-engine] Created new session 3a78cd98-65a9-433f-b74e-a29741e955cb
+2026-08-26T00:23:32.5623869Z [cca-engine] Steering mode: mission-control session=3a78cd98-65a9-433f-b74e-a29741e955cb callback_accepts_user_messages=false
+2026-08-26T00:23:32.5696687Z [cca-engine] Sending prompt for action=task...
+2026-08-26T00:23:32.6035953Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'github-mcp-server': pending
+2026-08-26T00:23:32.6838655Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'playwright': pending
+2026-08-26T00:23:32.6839853Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'runtime-tools': pending
+2026-08-26T00:23:32.6841379Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'engine-tools': pending
+2026-08-26T00:23:32.6843439Z ::***::
+2026-08-26T00:23:32.7832210Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'playwright': connected
+2026-08-26T00:23:32.8103476Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'github-mcp-server': connected
+2026-08-26T00:23:32.8205709Z [cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=0)
+2026-08-26T00:23:33.0584759Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'engine-tools': connected
+2026-08-26T00:23:33.3518809Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'runtime-tools': connected
+2026-08-26T00:23:33.3523016Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'runtime-tools': connected
+2026-08-26T00:23:33.3525091Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'github-mcp-server': connected
+2026-08-26T00:23:33.3526662Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'playwright': connected
+2026-08-26T00:23:33.3528327Z [cca-engine] [session=3a78cd98-65a9-433f-b74e-a29741e955cb] MCP server 'engine-tools': connected
+2026-08-26T00:23:33.4900065Z [cca-engine] turn=0 user.message: 1833 chars
+2026-08-26T00:23:33.5434581Z [cca-engine] turn=1 assistant.turn_start
+2026-08-26T00:23:33.5538293Z [cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=0)
+2026-08-26T00:23:33.7692048Z [cca-engine] Mission Control steering poll found 1 pending command(s) for session 3a78cd98-65a9-433f-b74e-a29741e955cb: f9901a8f-3f5d-4093-8c57-5450a985604b
+2026-08-26T00:23:33.7693034Z [cca-engine] Ignoring unsupported Mission Control command f9901a8f-3f5d-4093-8c57-5450a985604b of type abort
+2026-08-26T00:23:37.6966030Z ##[error]The operation was canceled.
+2026-08-26T00:23:37.7052579Z ##[group]Run rm -rf "/home/runner/work/_temp/runtime-logs/mkcert" 2>/dev/null || true
+2026-08-26T00:23:37.7053450Z [36;1mrm -rf "/home/runner/work/_temp/runtime-logs/mkcert" 2>/dev/null || true[0m
+2026-08-26T00:23:37.7054592Z [36;1mrm -rf /opt/copilot-runtime/mkcert-ca/ 2>/dev/null || true[0m
+2026-08-26T00:23:37.7093223Z shell: /usr/bin/bash -e {0}
+2026-08-26T00:23:37.7105007Z env:
+2026-08-26T00:23:37.7105256Z   SHOULD_CONTINUE: true
+2026-08-26T00:23:37.7105564Z   COPILOT_AGENT_START_TIME_SEC: 1787703803
+2026-08-26T00:23:37.7105905Z   COPILOT_AGENT_TIMEOUT_MIN: 59
+2026-08-26T00:23:37.7106232Z   COPILOT_PREINSTALLED_RUNTIME: true
+2026-08-26T00:23:37.7106533Z ##[endgroup]
+2026-08-26T00:23:37.7220483Z ##[group]Run echo "Cleaning up..." && \
+2026-08-26T00:23:37.7220857Z [36;1mecho "Cleaning up..." && \[0m
+2026-08-26T00:23:37.7221232Z [36;1mmkdir -p "/home/runner/work/_temp/runtime-logs" && \[0m
+2026-08-26T00:23:37.7222078Z [36;1mcurl -L -H "Content-Type: application/json" -H "Accept: application/json" --data '{"oid":'$GITHUB_REPOSITORY_OWNER_ID',"rid":'$GITHUB_REPOSITORY_ID',"wid":'$GITHUB_RUN_ID'}' \[0m
+2026-08-26T00:23:37.7226219Z [36;1m  -H "Authorization: ***" -H "X-GitHub-Copilot-Cleanup-List: ***,***,***" \[0m
+2026-08-26T00:23:37.7227010Z [36;1m  "https://api.individual.githubcopilot.com/agents/swe/agent/cleanup" > "/home/runner/work/_temp/runtime-logs/clean.log" 2>&1[0m
+2026-08-26T00:23:37.7262033Z shell: /usr/bin/bash -e {0}
+2026-08-26T00:23:37.7262317Z env:
+2026-08-26T00:23:37.7262532Z   SHOULD_CONTINUE: true
+2026-08-26T00:23:37.7262820Z   COPILOT_AGENT_START_TIME_SEC: 1787703803
+2026-08-26T00:23:37.7263138Z   COPILOT_AGENT_TIMEOUT_MIN: 59
+2026-08-26T00:23:37.7263476Z   COPILOT_PREINSTALLED_RUNTIME: true
+2026-08-26T00:23:37.7263763Z ##[endgroup]
+2026-08-26T00:23:37.7319511Z Cleaning up...
+2026-08-26T00:23:38.2010183Z Cleaning up orphan processes
+2026-08-26T00:23:38.2377378Z Terminate orphan process: pid (3109) (MainThread)
+2026-08-26T00:23:38.2508614Z Terminate orphan process: pid (3171) (launch.sh)
+2026-08-26T00:23:38.2783267Z Terminate orphan process: pid (3682) (MainThread)
+2026-08-26T00:23:38.2913828Z Terminate orphan process: pid (3776) (MainThread)
+2026-08-26T00:23:38.2993204Z Terminate orphan process: pid (3818) (MainThread)
+2026-08-26T00:23:38.3097076Z Terminate orphan process: pid (3819) (MainThread)
+2026-08-26T00:23:38.3232499Z Terminate orphan process: pid (3820) (MainThread)
+2026-08-26T00:23:38.3423045Z Terminate orphan process: pid (3868) (curl)
